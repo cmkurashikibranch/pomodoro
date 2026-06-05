@@ -1,0 +1,18 @@
+{
+  "name": "ポモドーロタイマー",
+  "short_name": "ポモドーロ",
+  "description": "集中と休憩のリズムを作るポモドーロタイマー",
+  "start_url": "./pomodoro.html",
+  "display": "standalone",
+  "background_color": "#f8f7f4",
+  "theme_color": "#D4622A",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/pomodoro-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
